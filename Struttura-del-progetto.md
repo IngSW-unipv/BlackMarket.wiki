@@ -1,6 +1,6 @@
 Il diagramma delle classi illustra la struttura iniziale del progetto:
 
-![Diagramma delle classi]( BlackMarket/docs/blackmarket.png )
+![Diagramma delle classi]( https://github.com/IngSW-unipv/BlackMarket/raw/master/docs/blackmarket.png )
 
 Brevemente, le classi hanno le seguenti responsabilità:
 
