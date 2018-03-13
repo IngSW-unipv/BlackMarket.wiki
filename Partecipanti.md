@@ -16,3 +16,6 @@ dal secondo in poi (in modo sempre onesto se il partner è stato inizialmente on
 
 ### GallottaRoberto
 Sfrutta l'overflow nell'assegnazione della multa (_fine_) per darsi soldi. Non è stato trovato da nessuna parte, nella documentazione fornita, nulla in contrario al barare.
+
+### GorettiMatteo
+Consegna a prescindere valigette vuote poiché è il metodo più sicuro e redditizio.
