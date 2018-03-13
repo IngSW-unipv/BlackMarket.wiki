@@ -13,3 +13,6 @@ Lancia una moneta per decidere se consegnare una valigetta vuota o una piena.
 Per ciascuna sequenza di scambi prende la prima decisione lanciando una moneta.
 Osserva il comportamento del suo partner nel primo scambio e si comporta di conseguenza 
 dal secondo in poi (in modo sempre onesto se il partner è stato inizialmente onesto, in modo sempre disonesto se il partner è stato inizialmente disonesto).
+
+### GallottaRoberto
+Sfrutta l'overflow nell'assegnazione della multa (_fine_) per darsi soldi. Non è stato trovato da nessuna parte, nella documentazione fornita, nulla in contrario al barare.
