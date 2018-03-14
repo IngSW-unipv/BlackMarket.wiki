@@ -15,7 +15,7 @@ Osserva il comportamento del suo partner nel primo scambio e si comporta di cons
 dal secondo in poi (in modo sempre onesto se il partner è stato inizialmente onesto, in modo sempre disonesto se il partner è stato inizialmente disonesto).
 
 ### GallottaRoberto
-Sfrutta l'overflow nell'assegnazione della multa (_fine_) per darsi soldi. Non è stato trovato da nessuna parte, nella documentazione fornita, nulla in contrario al barare.
+Sfrutta**va** l'overflow nell'assegnazione della multa (_fine_) per darsi soldi. Non è stato trovato da nessuna parte, nella documentazione fornita, nulla in contrario al barare - ma a quanto pare non andava bene ed ora non è più possibile farlo. Meglio così.
 
 ### GorettiMatteo
 Consegna a prescindere valigette vuote poiché è il metodo più sicuro e redditizio.
