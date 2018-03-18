@@ -19,4 +19,4 @@ Sfrutta**va** l'overflow nell'assegnazione della multa (_fine_) per darsi soldi.
 Ma alla fine c'è stata l'alleanza con WizardDealer e si vedrà quanto sarà stato intelligente.
 
 ### GorettiMatteo
-Consegna a prescindere valigette vuote poiché è il metodo più sicuro e redditizio.
+Basa la strategia sulla fiducia, se viene truffato troppe volte cerca a sua volta di truffare.
