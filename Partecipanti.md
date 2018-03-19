@@ -21,5 +21,8 @@ Ma alla fine c'è stata l'alleanza con WizardDealer e si vedrà quanto sarà sta
 ### GorettiMatteo
 Basa la strategia sulla fiducia, se viene truffato troppe volte cerca a sua volta di truffare.
 
+### CaroloNicolas
+Inizialmente si comporta in modo onesto; poi segue le mosse dell'avversario per metà degli scambi e, infine, lo truffa comunque per l'altra metà.
+
 ### ******NgankemLaurence******
 al primo scambio si fida ,poi osserva il comportamento dell'altro giocatore e agisce in base a quello.
